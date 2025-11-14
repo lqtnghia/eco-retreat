@@ -1,0 +1,95 @@
+{
+  "default": {
+    "firstScene": "entrance",
+    "sceneFadeDuration": 1500
+  },
+  "scenes": {
+    "entrance": {
+      "title": "Lối vào chính",
+      "hfov": 120,
+      "pitch": -5,
+      "yaw": 0,
+      "panorama": "/panos/entrance.jpg",
+      "hotSpots": [
+        {
+          "pitch": -10,
+          "yaw": 30,
+          "type": "scene",
+          "text": "Vào khu vườn",
+          "sceneId": "garden"
+        }
+      ]
+    },
+    "garden": {
+      "title": "Vườn tre & hồ sen",
+      "hfov": 130,
+      "pitch": -8,
+      "yaw": 180,
+      "panorama": "/panos/garden.jpg",
+      "hotSpots": [
+        {
+          "pitch": -5,
+          "yaw": -90,
+          "type": "scene",
+          "text": "Nhà hàng",
+          "sceneId": "restaurant"
+        },
+        {
+          "pitch": -15,
+          "yaw": 120,
+          "type": "scene",
+          "text": "Hồ bơi",
+          "sceneId": "pool"
+        }
+      ]
+    },
+    "restaurant": {
+      "title": "Nhà hàng xanh",
+      "hfov": 110,
+      "pitch": -3,
+      "yaw": 45,
+      "panorama": "/panos/restaurant.jpg",
+      "hotSpots": [
+        {
+          "pitch": -10,
+          "yaw": -135,
+          "type": "scene",
+          "text": "Quay lại vườn",
+          "sceneId": "garden"
+        }
+      ]
+    },
+    "pool": {
+      "title": "Hồ bơi vô cực",
+      "hfov": 140,
+      "pitch": -10,
+      "yaw": 270,
+      "panorama": "/panos/pool.jpg",
+      "hotSpots": [
+        {
+          "pitch": -5,
+          "yaw": 90,
+          "type": "scene",
+          "text": "Villa",
+          "sceneId": "villa"
+        }
+      ]
+    },
+    "villa": {
+      "title": "Villa hướng hồ",
+      "hfov": 100,
+      "pitch": 0,
+      "yaw": 0,
+      "panorama": "/panos/villa.jpg",
+      "hotSpots": [
+        {
+          "pitch": -20,
+          "yaw": 180,
+          "type": "scene",
+          "text": "Quay lại",
+          "sceneId": "pool"
+        }
+      ]
+    }
+  }
+}
